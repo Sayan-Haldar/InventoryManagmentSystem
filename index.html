@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventory Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Inventory Management System</h1>
+        <div class="form-section">
+            <h2>Add New Inventory</h2>
+            <form id="inventory-form">
+                <input type="text" id="product-name" placeholder="Product Name" required>
+                <input type="number" id="product-quantity" placeholder="Quantity" min="1" required>
+                <button type="submit">Add Inventory</button>
+            </form>
+        </div>
+        <div class="table-section">
+            <h2>All Inventory</h2>
+            <table id="inventory-table">
+                <thead>
+                    <tr>
+                        <th>no</th>
+                        <th>Product Name</th>
+                        <th>Quantity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

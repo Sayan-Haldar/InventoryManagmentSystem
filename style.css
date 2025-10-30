@@ -1,0 +1,68 @@
+body {
+    background: white;
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: blue;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px black;
+    padding: 30px 30px 40px 30px;
+}
+h1, h2 {
+    text-align: center;
+    color: #3b3939;
+}
+.form-section {
+    margin-bottom: 30px;
+}
+#inventory-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+#inventory-form input, #inventory-form button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    min-width: 200px;
+    font-size: 1rem;
+}
+#inventory-form button {
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    min-width: 150px;
+    /* transition: background 0.2s; */
+}
+#inventory-form button:hover {
+    background: #388e3c;
+}
+.table-section {
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+th, td {
+    border: 1px solid #c49e9e;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background: #f0f0f0;
+    color: #333;
+}
+/* tbody tr:nth-child(even) {
+    background: #fafafa;
+} */
+
+
+
